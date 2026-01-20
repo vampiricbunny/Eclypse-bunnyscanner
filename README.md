@@ -162,11 +162,18 @@ Additonal report per section:
 The following is a example of options for just ONE of the scans it has 70 overall tools and over 650 options not counting total customization of things like passwords or attacks.
 You will also see scan suggestions if the person is not familar with or forgot what may or may not be ok.
 
-![alt text](14.JPG) 
+![alt text](14.JPG)
+
 ![alt text](7-4.JPG)
-![alt text](8.-2.JPG) 
-![alt text](9-2.JPG) 
+
+![alt text](8.-2.JPG)
+
+![alt text](9-2.JPG)
+
 ![alt text](10.JPG)
+
 ![alt text](11.JPG)
-![alt text](12.JPG) 
+
+![alt text](12.JPG)
+
 ![alt text](13.JPG)
