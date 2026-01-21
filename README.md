@@ -1,8 +1,7 @@
 # Eclypse-bunnyscanner
 Eclypse-bunnyscanner web scanner reporting device.
 
-![vampiricbunny scanner](<overall look.jpg>)
-
+![vampiricbunny scanner](<pics/overall look.jpg>)
 
 
 
@@ -36,14 +35,14 @@ Bug hunting today is no longer just a technical skill. It’s a vivid, pulse-qui
 
  Wild cards are ok and it will also do ip addresses put the targets on 1 side not to touch on the other.
 
-![Targets](1.JPG)
+![Targets](pics/1.JPG)
 
 In security assessments such as bug hunting and penetration testing, different clients have different comfort levels with how much interaction they allow with their systems. Some organizations permit active scanning, which involves sending traffic, probing endpoints, and using automated tools to identify vulnerabilities. Active methods can reveal deeper issues because they simulate real attacker behavior, but they also carry more risk — such as triggering alerts, impacting performance, or interacting with sensitive systems. Clients who understand and accept these risks often allow active scanning under controlled conditions and with explicit authorization.
 
 Other clients restrict testing to passive techniques only, meaning testers can observe, analyze, and review systems without generating intrusive traffic. Passive approaches might include reviewing public information, analyzing configurations, or monitoring network data without directly probing services. These clients typically choose passive-only testing to avoid operational disruption, reduce legal exposure, or protect critical infrastructure. While passive testing is safer, it provides a narrower view of potential vulnerabilities, so the scope and expectations must be clearly defined from the start.
 * this is the master on off it will auto select off or on whatever is active or passive by this box
 
-![rules](2.JPG)
+![rules](pics/2.JPG)
 
 Stage 0: Passive OSINT
 Tools: TheHarvester (email harvesting), Recon-ng (OSINT framework requiring API keys), crt.sh (SSL certificates), WHOIS (domain registration info), dig (DNS lookup utility), DNS Enumeration (A, MX, NS, TXT, SOA records).
@@ -68,7 +67,7 @@ Example: Scans open ports on target hosts and identifies running services, such 
 Stage 4 is the top api icons for more public data: aka shodan free or paid.
 Has the abilty to use api as well as masking if you wish to stream while hacking 
 
-![alt text](17.png)
+![alt text](pics/17.png)
 
 Stage 5: TLS/SSL Analysis
 Tools: testssl.sh (comprehensive SSL/TLS testing), Sslyze (fast SSL/TLS scanner).
@@ -92,7 +91,7 @@ Stage 9: Parameter Fuzzing
 Tools: WFuzz (web application fuzzer), SQLMap (SQL injection detection and exploitation).
 Example: Tests URL parameters for injection vulnerabilities like SQL injection by fuzzing inputs to identify exploitable flaws in data handling.
 
-![stage 0](2a.png)
+![stage 0](pics/2a.png)
 
 Stage 10: Secrets & Cloud Exposure
 Tools: TruffleHog (secrets scanner), GitLeaks (git secrets), Cloud_enum (cloud bucket enumeration), Nuclei (exposures/secrets templates), S3Scanner (AWS S3 bucket scanner), Bucket scanner (active).
@@ -123,7 +122,7 @@ Stage 15: Exploitation
 Tools: Attack Path Generator, Business Object Mapper, Logic Gap Detector, Rate Limit & Abuse Advisor, Race Condition Assistant, Manual Payload Workspace, Analyst Notes Engine.
 Example: Simulates advanced exploitation paths, such as chaining vulnerabilities or testing rate limits, to assess potential impacts in a controlled manner.
 
-![10 to 15](4-1.JPG)
+![10 to 15](pics/4-1.JPG)
 
 It can estimate the amount of time required based on which options are selected or deselected, and it also includes convenient “Select All” and “Select None” controls. When the process is finished or even if it’s stopped early, you can click View Results to generate a report. It also provides the option to export a JSON file containing the data collected up to that point.
 
@@ -132,48 +131,48 @@ Risk score located in this picture is powered by bug crowed  and will go up depe
 The download section will let you download any part already done in the scan part via text file.
 POC will only be ran once all other steps are done. This attempts to prove to the satisfaction of bug crowed the bug is real and why.
 
-![live output](6.JPG)
+![live output](pics/6.JPG)
 This is the live out put (whats its doing right now) 
-![output](23.png)
+![output](pics/23.png)
 
 
 Has over all status bar + a status bar for each section:
-![status bar](22.png)
-![alt text](16.png)
+![status bar](pics/22.png)
+![alt text](pics/16.png)
 
 If you push the results button it will give a full report based off the url you are currently selected:
 
-![site](15.png)
+![site](pics/15.png)
 
-![overall](24.png)
+![overall](pics/24.png)
 
 Charts based off scans:
 
-![alt text](19-1.png)
+![alt text](pics/19-1.png)
 
-![alt text](25-1.png)
+![alt text](pics/25-1.png)
 
 Additonal report per section:
 
 
-![alt text](18-1.png)
-![alt text](26-1.png)
+![alt text](pics/18-1.png)
+![alt text](pics/26-1.png)
 
 The following is a example of options for just ONE of the scans it has 70 overall tools and over 650 options not counting total customization of things like passwords or attacks.
 You will also see scan suggestions if the person is not familar with or forgot what may or may not be ok.
 
-![alt text](14.JPG)
+![alt text](pics/14.JPG)
 
-![alt text](7-4.JPG)
+![alt text](pics/7-4.JPG)
 
-![alt text](8.-2.JPG)
+![alt text](pics/8.-2.JPG)
 
-![alt text](9-2.JPG)
+![alt text](pics/9-2.JPG)
 
-![alt text](10.JPG)
+![alt text](pics/10.JPG)
 
-![alt text](11.JPG)
+![alt text](pics/11.JPG)
 
-![alt text](12.JPG)
+![alt text](pics/12.JPG)
 
-![alt text](13.JPG)
+![alt text](pics/13.JPG)
